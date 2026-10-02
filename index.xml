@@ -5,7 +5,7 @@
     <link>https://namratadeka.github.io/</link>
       <atom:link href="https://namratadeka.github.io/index.xml" rel="self" type="application/rss+xml" />
     <description>Namrata Deka</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 26 Jan 2026 14:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 08 Sep 2026 14:00:00 +0000</lastBuildDate>
     <image>
       <url>https://namratadeka.github.io/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
       <title>Namrata Deka</title>
@@ -13,9 +13,17 @@
     </image>
     
     <item>
+      <title>MoVA: Learning Asymmetric Dual Projections for Modular Long Video‑Text Alignment</title>
+      <link>https://namratadeka.github.io/publication/mova/</link>
+      <pubDate>Tue, 08 Sep 2026 14:00:00 +0000</pubDate>
+      <guid>https://namratadeka.github.io/publication/mova/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Controllable Video Generation with Provable Disentanglement</title>
       <link>https://namratadeka.github.io/publication/covogan/</link>
-      <pubDate>Mon, 26 Jan 2026 14:00:00 +0000</pubDate>
+      <pubDate>Thu, 23 Apr 2026 14:00:00 +0000</pubDate>
       <guid>https://namratadeka.github.io/publication/covogan/</guid>
       <description></description>
     </item>
@@ -49,6 +57,14 @@
       <link>https://namratadeka.github.io/publication/ppai2022/</link>
       <pubDate>Fri, 25 Feb 2022 14:00:00 +0000</pubDate>
       <guid>https://namratadeka.github.io/publication/ppai2022/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Harsh Shrivastava</title>
+      <link>https://namratadeka.github.io/author/harsh-shrivastava/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://namratadeka.github.io/author/harsh-shrivastava/</guid>
       <description></description>
     </item>
     
