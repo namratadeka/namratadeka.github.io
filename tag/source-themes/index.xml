@@ -5,12 +5,20 @@
     <link>https://namratadeka.github.io/tag/source-themes/</link>
       <atom:link href="https://namratadeka.github.io/tag/source-themes/index.xml" rel="self" type="application/rss+xml" />
     <description>Source Themes</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 08 Sep 2026 14:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 26 Apr 2027 09:00:00 +0000</lastBuildDate>
     <image>
       <url>https://namratadeka.github.io/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
       <title>Source Themes</title>
       <link>https://namratadeka.github.io/tag/source-themes/</link>
     </image>
+    
+    <item>
+      <title>Structural Extrapolative Data Generation: Hardness, Feasibility, and Formal Conditions</title>
+      <link>https://namratadeka.github.io/publication/sedge/</link>
+      <pubDate>Mon, 26 Apr 2027 09:00:00 +0000</pubDate>
+      <guid>https://namratadeka.github.io/publication/sedge/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>MoVA: Learning Asymmetric Dual Projections for Modular Long Video‑Text Alignment</title>
